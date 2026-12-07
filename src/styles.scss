@@ -1,1 +1,61 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-main: #0b0910;
+  --bg-surface: #14111d;
+  --bg-surface-hover: #1c1829;
+  --bg-input: #0f0c17;
+  --border-subtle: rgba(244, 114, 182, 0.14);
+  --border-active: #f472b6;
+
+  /* Paleta Cubito Store (Rosa Diamante + Coral Suave) */
+  --primary: #ec4899;
+  --primary-soft: #f472b6;
+  --primary-hover: #db2777;
+  --accent-peach: #fda4af;
+
+  --text-main: #fdf2f8;
+  --text-muted: #a199b5;
+
+  /* Estados estrictos para Mis Pedidos (Solo Amarillo y Verde) */
+  --status-yellow-bg: rgba(234, 179, 8, 0.16);
+  --status-yellow-border: rgba(234, 179, 8, 0.45);
+  --status-yellow-text: #facc15;
+
+  --status-green-bg: rgba(34, 197, 94, 0.16);
+  --status-green-border: rgba(34, 197, 94, 0.45);
+  --status-green-text: #4ade80;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .brand-title {
+  font-family: 'Outfit', sans-serif;
+}
+
+button, input {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+::-webkit-scrollbar-thumb {
+  background: #2a223d;
+  border-radius: 6px;
+}
